@@ -1,0 +1,10 @@
+/planner_server:
+  ros__parameters:
+    /bond_disable_heartbeat_timeout: true
+    RRT:
+      plugin: nav2_rrt_planner/RRTPlanner
+    expected_planner_frequency: 20.0
+    planner_plugins:
+    - RRT
+    use_sim_time: false
+

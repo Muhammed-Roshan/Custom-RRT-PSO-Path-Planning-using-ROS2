@@ -1,0 +1,7 @@
+<library path="libnav2_rrt_planner">
+  <class name="nav2_rrt_planner/RRTPSOPlanner"
+         type="nav2_rrt_planner::RRTPSOPlanner"
+         base_class_type="nav2_core::GlobalPlanner">
+    <description>RRT Global Planner Plugin</description>
+  </class>
+</library>
